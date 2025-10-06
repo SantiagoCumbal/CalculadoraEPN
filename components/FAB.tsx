@@ -6,7 +6,7 @@ import {
   Text,
   ViewStyle,
 } from "react-native";
-import { vibrate } from "./HAPTICS"; // 👈 importa tu módulo (ajusta la ruta si está en otra carpeta)
+import { vibrate } from "./HAPTICS"; 
 
 export interface FABProps
   extends Omit<PressableProps, "onPress" | "children" | "style"> {
@@ -30,8 +30,8 @@ const FAB = memo(function FAB({
   return (
     <Pressable
       onPress={() => {
-        vibrate("light"); // 👈 vibra cada vez que se presiona
-        onKey(label);     // 👈 luego ejecuta la acción normal del botón
+        vibrate("light"); // vibra cada vez que se presiona
+        onKey(label);     // luego ejecuta la acción normal del botón
       }}
       android_ripple={{ color: "rgba(255,255,255,0.15)", borderless: false }}
       style={[
